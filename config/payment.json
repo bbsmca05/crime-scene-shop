@@ -1,4 +1,4 @@
 {
   "gateway": "demo-pay",
-  "timeout_seconds": 3
+  "timeout_seconds": 30
 }
